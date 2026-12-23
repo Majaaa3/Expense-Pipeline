@@ -1,0 +1,6 @@
+.env
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+nQode Practical Assignment.pdf
