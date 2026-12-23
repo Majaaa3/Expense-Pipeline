@@ -108,11 +108,11 @@ def decide(claim, document, facts, duplicate_ids, policy) -> Result:
     if facts["transport_type"] == "taxi" and document.hour is not None and start <= document.hour < end:
         reviews.append("The taxi ride was in the middle of the night, which does not fit the stated "
                        f"purpose \"{claim['description']}\". Check with the employee what the ride was for")
-    elif not facts["description_matches"]:
-        reviews.append(f"{sentence(facts['concern'])} Check that the right document is attached")
     elif facts["purpose"] != "clear" and not public_transport:
         reviews.append(f"{sentence(facts['concern'])} Ask the employee what was bought and for what "
                        "business purpose")
+    elif not facts["description_matches"]:
+        reviews.append(f"{sentence(facts['concern'])} Check that the right document is attached")
     if reviews:
         return result(MANUAL_REVIEW, " ".join(sentence(text) for text in reviews))
 
@@ -124,10 +124,10 @@ def decide(claim, document, facts, duplicate_ids, policy) -> Result:
         checks.append("the taxi ride has a business purpose")
     if meal:
         checks.append(f"the meal is within the {meal_limit} EUR limit"
-                      + (f" for a client meal ({client})" if has_client and meal > limits["meal_eur"] else ""))
+                      + (f" for a client meal ({client})" if has_client else ""))
     if "accommodation" in totals:
         checks.append(f"the room is within {limits['accommodation_per_night_eur']} EUR per night")
     if purchases:
         checks.append(f"the purchase is within the {limits['auto_approve_eur']} EUR limit")
-    checks.append("the amount matches the document")
-    return result(APPROVED, f"{sentence(facts['summary'])} {sentence(', and '.join(checks))}")
+    return result(APPROVED, f"{sentence(facts['summary'])} "
+                  f"{sentence(', '.join(checks + ['']) + 'and the amount matches the document')}")

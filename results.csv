@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains only alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services total 480.00 EUR, over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+3,accommodation,110.00,APPROVED,"Hotel accommodation for conference in Belgrade. The room is within 120.00 EUR per night, and the amount matches the document."
+4,meal,60.00,APPROVED,"Lunch with client Omega Ltd. The meal is within the 80.00 EUR limit for a client meal (Omega Ltd), and the amount matches the document."
+5,services,150.00,APPROVED,"Conference room rental for a client presentation. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+6,meal,25.00,APPROVED,"Lunch containing pasta, salad, and lemonade. The meal is within the 30.00 EUR limit, and the amount matches the document."
+7,software,80.00,APPROVED,"Project management software license. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+8,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 23. Check which claim is valid and make sure it is paid only once.
+9,meal,95.00,REJECTED,The meal cost 95.00 EUR and the limit for a meal with a client (Delta Ltd) is 80.00 EUR.
+10,other,90.00,REJECTED,"The document contains only personal items (Wireless game controller, Video game, sports simulation), which is not reimbursed."
+11,services,60.00,MANUAL_REVIEW,The claim description is too vague to determine the business purpose. Ask the employee what was bought and for what business purpose.
+12,equipment,200.00,APPROVED,"Mechanical keyboard and wireless mouse for work. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+13,transport,10.00,REJECTED,The claim is for 30.00 EUR but the document shows 10.00 EUR.
+14,software,49.00,APPROVED,"Single seat icon pack license. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. Check that the original purchase was reimbursed and that the refund is settled against it.
+16,accommodation,115.00,APPROVED,"Accommodation in Vienna for a trade fair. The room is within 120.00 EUR per night, and the amount matches the document."
+17,accommodation,140.00,APPROVED,"Hotel accommodation, dinner and parking for business trip. The meal is within the 30.00 EUR limit, the room is within 120.00 EUR per night, and the amount matches the document."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services total 450.00 EUR, over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+19,meal,24.80,APPROVED,"Lunch with a client at The Brew Café. The meal is within the 80.00 EUR limit for a client meal (Muller GmbH), and the amount matches the document."
+20,transport,14.00,APPROVED,"Taxi ride to meeting. The taxi ride has a business purpose, and the amount matches the document."
+21,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 25. Check which claim is valid and make sure it is paid only once.
+22,accommodation,300.00,REJECTED,Accommodation costs 150.00 EUR per night and the limit is 120.00 EUR.
+23,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 8. Check which claim is valid and make sure it is paid only once.
+24,transport,9.00,APPROVED,"Airport bus ticket to city centre in Budapest. Public transport is always approved, and the amount matches the document."
+25,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 21. Check which claim is valid and make sure it is paid only once.
+26,services,150.00,APPROVED,"Online course and software architecture book. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+27,services,100.00,APPROVED,"Contract translation services. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+28,meal,40.00,REJECTED,The meal cost 40.00 EUR and the limit for a meal without a named client is 30.00 EUR.
+29,other,45.00,MANUAL_REVIEW,The description is too vague and the items are unidentified. Ask the employee what was bought and for what business purpose.
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services total 530.00 EUR, over the 200.00 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+31,services,35.00,APPROVED,"Day pass for coworking space in Ljubljana. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+32,transport,12.00,APPROVED,"Bus ticket from Novi Sad to Belgrade. Public transport is always approved, and the amount matches the document."
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride was in the middle of the night, which does not fit the stated purpose ""Taxi, business meeting"". Check with the employee what the ride was for."
+34,equipment,150.00,APPROVED,"24 inch Full HD monitor. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. Check that the original purchase was reimbursed and that the refund is settled against it.
+36,services,120.00,APPROVED,"Workshop room rental. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+37,transport,59.90,APPROVED,"Train ticket from Berlin to Hamburg. Public transport is always approved, and the amount matches the document."
+38,software,12.00,APPROVED,"Monthly license for note-taking tool. The purchase is within the 200.00 EUR limit, and the amount matches the document."
+39,transport,30.00,APPROVED,"Monthly public transport pass for December 2026. Public transport is always approved, and the amount matches the document."
+40,meal,6.00,APPROVED,"Breakfast pastry and yogurt during business trip. The meal is within the 30.00 EUR limit, and the amount matches the document."
